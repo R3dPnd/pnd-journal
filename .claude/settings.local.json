@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(update-config)",
+      "Bash(mv \"16-learn-your-core-power-tools\" \"04-learn-your-core-power-tools\")",
+      "Bash(mv \"17-build-a-fold-down-wall-table\" \"05-build-a-fold-down-wall-table\")",
+      "Bash(mv \"18-build-12v-multi-circuit-fuse-block\" \"06-build-12v-multi-circuit-fuse-block\")",
+      "Bash(mv \"19-plumb-a-gravity-fed-water-system\" \"07-plumb-a-gravity-fed-water-system\")",
+      "Bash(mv \"20-scribe-a-panel-to-irregular-surface\" \"08-scribe-a-panel-to-irregular-surface\")",
+      "Bash(mv \"04-rust-remediation-and-undercoat\" \"01-rust-remediation-and-undercoat\")",
+      "Bash(mv \"05-insulate-the-van\" \"02-insulate-the-van\")",
+      "Bash(mv \"06-install-a-roof-fan\" \"03-install-a-roof-fan\")",
+      "Bash(mv \"07-build-and-install-platform-bed\" \"04-build-and-install-platform-bed\")",
+      "Bash(mv \"08-build-and-install-kitchen-unit\" \"05-build-and-install-kitchen-unit\")",
+      "WebSearch",
+      "WebFetch(domain:www.familyhandyman.com)",
+      "WebFetch(domain:fixthisbuildthat.com)"
+    ]
+  }
+}

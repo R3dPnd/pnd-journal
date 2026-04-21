@@ -1,0 +1,31 @@
+{
+	"folders": [
+		{
+			"path": "../../dann-of-thursday"
+		},
+		{
+			"path": "../../pnd-scripts"
+		},
+		{
+			"path": "../../pnd-cyber-research"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../pnd-leet-code"
+		},
+		{
+			"path": "../../pnd-dev-journal"
+		},
+		{
+			"path": "../../pnd-resume"
+		},
+		{
+			"path": "../../pnd-job-search"
+		}
+	],
+	"settings": {
+		"debug.internalConsoleOptions": "neverOpen"
+	}
+}
