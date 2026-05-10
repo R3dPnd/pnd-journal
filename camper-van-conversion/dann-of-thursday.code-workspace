@@ -1,27 +1,39 @@
 {
 	"folders": [
 		{
+			"name": "dann-of-thursday",
 			"path": "../../dann-of-thursday"
 		},
 		{
+			"name": "diablo-of-monday",
+			"path": "../../diablo-of-monday"
+		},
+		{
+			"name": "pnd-scripts",
 			"path": "../../pnd-scripts"
 		},
 		{
+			"name": "pnd-cyber-research",
 			"path": "../../pnd-cyber-research"
 		},
 		{
+			"name": "pnd-journal",
 			"path": ".."
 		},
 		{
+			"name": "pnd-leet-code",
 			"path": "../../pnd-leet-code"
 		},
 		{
+			"name": "pnd-dev-journal",
 			"path": "../../pnd-dev-journal"
 		},
 		{
+			"name": "pnd-resume",
 			"path": "../../pnd-resume"
 		},
 		{
+			"name": "pnd-job-search",
 			"path": "../../pnd-job-search"
 		}
 	],
